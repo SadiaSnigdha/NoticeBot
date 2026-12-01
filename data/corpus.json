@@ -1,0 +1,202 @@
+[
+  {
+    "notice_id": "DN-001",
+    "text": "DN-001 is a compliance notice issued by Northwind Grid for Ontario. It takes effect on 2026-01-02. The response deadline is 2026-01-02. A penalty of 200.00 USD may apply. Required action: Submit the completed compliance report. Questions may be sent to notices001@northwindgrid.example."
+  },
+  {
+    "notice_id": "DN-002",
+    "text": "DN-002 is a rate change notice issued by Contoso Cloud for California. It takes effect on 2026-02-03. The response deadline is 2026-02-03. A penalty of 325.00 USD may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices002@contosocloud.example."
+  },
+  {
+    "notice_id": "DN-003",
+    "text": "DN-003 is a service outage notice issued by Blue Harbor Bank for Texas. It takes effect on 2026-03-04. The response deadline is 2026-03-04. A penalty of 450.00 EUR may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices003@blueharborbank.example."
+  },
+  {
+    "notice_id": "DN-004",
+    "text": "DN-004 is a privacy notice issued by Fabrikam Transit for New York. It takes effect on 2026-04-05. No response deadline is stated. A penalty of 575.00 USD may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices004@fabrikamtransit.example."
+  },
+  {
+    "notice_id": "DN-005",
+    "text": "DN-005 is a safety notice issued by Adventure Works Energy for British Columbia. It takes effect on 2026-05-06. The response deadline is 2026-05-06. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices005@adventureworksenergy.example."
+  },
+  {
+    "notice_id": "DN-006",
+    "text": "DN-006 is a compliance notice issued by Tailspin Health for Quebec. It takes effect on 2026-06-07. The response deadline is 2026-06-07. A penalty of 825.00 EUR may apply. Required action: Submit the completed compliance report. Questions may be sent to notices006@tailspinhealth.example."
+  },
+  {
+    "notice_id": "DN-007",
+    "text": "DN-007 is a rate change notice issued by Woodgrove Data for Washington. It takes effect on 2026-07-08. The response deadline is 2026-07-08. A penalty of 950.00 USD may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices007@woodgrovedata.example."
+  },
+  {
+    "notice_id": "DN-008",
+    "text": "DN-008 is a service outage notice issued by Proseware Telecom for Illinois. It takes effect on 2026-08-09. No response deadline is stated. A penalty of 1,075.00 USD may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices008@prosewaretelecom.example."
+  },
+  {
+    "notice_id": "DN-009",
+    "text": "DN-009 is a privacy notice issued by Northwind Grid for Ontario. It takes effect on 2026-09-10. The response deadline is 2026-09-10. A penalty of 1,200.00 EUR may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices009@northwindgrid.example."
+  },
+  {
+    "notice_id": "DN-010",
+    "text": "DN-010 is a safety notice issued by Contoso Cloud for California. It takes effect on 2026-10-11. The response deadline is 2026-10-11. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices010@contosocloud.example."
+  },
+  {
+    "notice_id": "DN-011",
+    "text": "DN-011 is a compliance notice issued by Blue Harbor Bank for Texas. It takes effect on 2026-11-12. The response deadline is 2026-11-12. A penalty of 1,450.00 GBP may apply. Required action: Submit the completed compliance report. Questions may be sent to notices011@blueharborbank.example."
+  },
+  {
+    "notice_id": "DN-012",
+    "text": "DN-012 is a rate change notice issued by Fabrikam Transit for New York. It takes effect on 2026-12-13. No response deadline is stated. A penalty of 1,575.00 EUR may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices012@fabrikamtransit.example."
+  },
+  {
+    "notice_id": "DN-013",
+    "text": "DN-013 is a service outage notice issued by Adventure Works Energy for British Columbia. It takes effect on 2026-01-14. The response deadline is 2026-01-14. A penalty of 1,700.00 CAD may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices013@adventureworksenergy.example."
+  },
+  {
+    "notice_id": "DN-014",
+    "text": "DN-014 is a privacy notice issued by Tailspin Health for Quebec. It takes effect on 2026-02-15. The response deadline is 2026-02-15. A penalty of 1,825.00 USD may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices014@tailspinhealth.example."
+  },
+  {
+    "notice_id": "DN-015",
+    "text": "DN-015 is a safety notice issued by Woodgrove Data for Washington. It takes effect on 2026-03-16. The response deadline is 2026-03-16. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices015@woodgrovedata.example."
+  },
+  {
+    "notice_id": "DN-016",
+    "text": "DN-016 is a compliance notice issued by Proseware Telecom for Illinois. It takes effect on 2026-04-17. No response deadline is stated. A penalty of 2,075.00 USD may apply. Required action: Submit the completed compliance report. Questions may be sent to notices016@prosewaretelecom.example."
+  },
+  {
+    "notice_id": "DN-017",
+    "text": "DN-017 is a rate change notice issued by Northwind Grid for Ontario. It takes effect on 2026-05-18. The response deadline is 2026-05-18. A penalty of 2,200.00 USD may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices017@northwindgrid.example."
+  },
+  {
+    "notice_id": "DN-018",
+    "text": "DN-018 is a service outage notice issued by Contoso Cloud for California. It takes effect on 2026-06-19. The response deadline is 2026-06-19. A penalty of 2,325.00 EUR may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices018@contosocloud.example."
+  },
+  {
+    "notice_id": "DN-019",
+    "text": "DN-019 is a privacy notice issued by Blue Harbor Bank for Texas. It takes effect on 2026-07-20. The response deadline is 2026-07-20. A penalty of 2,450.00 USD may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices019@blueharborbank.example."
+  },
+  {
+    "notice_id": "DN-020",
+    "text": "DN-020 is a safety notice issued by Fabrikam Transit for New York. It takes effect on 2026-08-21. No response deadline is stated. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices020@fabrikamtransit.example."
+  },
+  {
+    "notice_id": "DN-021",
+    "text": "DN-021 is a compliance notice issued by Adventure Works Energy for British Columbia. It takes effect on 2026-09-22. The response deadline is 2026-09-22. A penalty of 2,700.00 EUR may apply. Required action: Submit the completed compliance report. Questions may be sent to notices021@adventureworksenergy.example."
+  },
+  {
+    "notice_id": "DN-022",
+    "text": "DN-022 is a rate change notice issued by Tailspin Health for Quebec. It takes effect on 2026-10-23. The response deadline is 2026-10-23. A penalty of 2,825.00 GBP may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices022@tailspinhealth.example."
+  },
+  {
+    "notice_id": "DN-023",
+    "text": "DN-023 is a service outage notice issued by Woodgrove Data for Washington. It takes effect on 2026-11-24. The response deadline is 2026-11-24. A penalty of 2,950.00 USD may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices023@woodgrovedata.example."
+  },
+  {
+    "notice_id": "DN-024",
+    "text": "DN-024 is a privacy notice issued by Proseware Telecom for Illinois. It takes effect on 2026-12-25. No response deadline is stated. A penalty of 3,075.00 EUR may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices024@prosewaretelecom.example."
+  },
+  {
+    "notice_id": "DN-025",
+    "text": "DN-025 is a safety notice issued by Northwind Grid for Ontario. It takes effect on 2026-01-26. The response deadline is 2026-01-26. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices025@northwindgrid.example."
+  },
+  {
+    "notice_id": "DN-026",
+    "text": "DN-026 is a compliance notice issued by Contoso Cloud for California. It takes effect on 2026-02-27. The response deadline is 2026-02-27. A penalty of 3,325.00 CAD may apply. Required action: Submit the completed compliance report. Questions may be sent to notices026@contosocloud.example."
+  },
+  {
+    "notice_id": "DN-027",
+    "text": "DN-027 is a rate change notice issued by Blue Harbor Bank for Texas. It takes effect on 2026-03-28. The response deadline is 2026-03-28. A penalty of 3,450.00 EUR may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices027@blueharborbank.example."
+  },
+  {
+    "notice_id": "DN-028",
+    "text": "DN-028 is a service outage notice issued by Fabrikam Transit for New York. It takes effect on 2026-04-01. No response deadline is stated. A penalty of 3,575.00 USD may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices028@fabrikamtransit.example."
+  },
+  {
+    "notice_id": "DN-029",
+    "text": "DN-029 is a privacy notice issued by Adventure Works Energy for British Columbia. It takes effect on 2026-05-02. The response deadline is 2026-05-02. A penalty of 3,700.00 USD may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices029@adventureworksenergy.example."
+  },
+  {
+    "notice_id": "DN-030",
+    "text": "DN-030 is a safety notice issued by Tailspin Health for Quebec. It takes effect on 2026-06-03. The response deadline is 2026-06-03. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices030@tailspinhealth.example."
+  },
+  {
+    "notice_id": "DN-031",
+    "text": "DN-031 is a compliance notice issued by Woodgrove Data for Washington. It takes effect on 2026-07-04. The response deadline is 2026-07-04. A penalty of 3,950.00 USD may apply. Required action: Submit the completed compliance report. Questions may be sent to notices031@woodgrovedata.example."
+  },
+  {
+    "notice_id": "DN-032",
+    "text": "DN-032 is a rate change notice issued by Proseware Telecom for Illinois. It takes effect on 2026-08-05. No response deadline is stated. A penalty of 4,075.00 USD may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices032@prosewaretelecom.example."
+  },
+  {
+    "notice_id": "DN-033",
+    "text": "DN-033 is a service outage notice issued by Northwind Grid for Ontario. It takes effect on 2026-09-06. The response deadline is 2026-09-06. A penalty of 4,200.00 GBP may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices033@northwindgrid.example."
+  },
+  {
+    "notice_id": "DN-034",
+    "text": "DN-034 is a privacy notice issued by Contoso Cloud for California. It takes effect on 2026-10-07. The response deadline is 2026-10-07. A penalty of 4,325.00 USD may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices034@contosocloud.example."
+  },
+  {
+    "notice_id": "DN-035",
+    "text": "DN-035 is a safety notice issued by Blue Harbor Bank for Texas. It takes effect on 2026-11-08. The response deadline is 2026-11-08. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices035@blueharborbank.example."
+  },
+  {
+    "notice_id": "DN-036",
+    "text": "DN-036 is a compliance notice issued by Fabrikam Transit for New York. It takes effect on 2026-12-09. No response deadline is stated. A penalty of 4,575.00 EUR may apply. Required action: Submit the completed compliance report. Questions may be sent to notices036@fabrikamtransit.example."
+  },
+  {
+    "notice_id": "DN-037",
+    "text": "DN-037 is a rate change notice issued by Adventure Works Energy for British Columbia. It takes effect on 2026-01-10. The response deadline is 2026-01-10. A penalty of 4,700.00 USD may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices037@adventureworksenergy.example."
+  },
+  {
+    "notice_id": "DN-038",
+    "text": "DN-038 is a service outage notice issued by Tailspin Health for Quebec. It takes effect on 2026-02-11. The response deadline is 2026-02-11. A penalty of 4,825.00 USD may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices038@tailspinhealth.example."
+  },
+  {
+    "notice_id": "DN-039",
+    "text": "DN-039 is a privacy notice issued by Woodgrove Data for Washington. It takes effect on 2026-03-12. The response deadline is 2026-03-12. A penalty of 4,950.00 CAD may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices039@woodgrovedata.example."
+  },
+  {
+    "notice_id": "DN-040",
+    "text": "DN-040 is a safety notice issued by Proseware Telecom for Illinois. It takes effect on 2026-04-13. No response deadline is stated. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices040@prosewaretelecom.example."
+  },
+  {
+    "notice_id": "DN-041",
+    "text": "DN-041 is a compliance notice issued by Northwind Grid for Ontario. It takes effect on 2026-05-14. The response deadline is 2026-05-14. A penalty of 5,200.00 USD may apply. Required action: Submit the completed compliance report. Questions may be sent to notices041@northwindgrid.example."
+  },
+  {
+    "notice_id": "DN-042",
+    "text": "DN-042 is a rate change notice issued by Contoso Cloud for California. It takes effect on 2026-06-15. The response deadline is 2026-06-15. A penalty of 5,325.00 EUR may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices042@contosocloud.example."
+  },
+  {
+    "notice_id": "DN-043",
+    "text": "DN-043 is a service outage notice issued by Blue Harbor Bank for Texas. It takes effect on 2026-07-16. The response deadline is 2026-07-16. A penalty of 5,450.00 USD may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices043@blueharborbank.example."
+  },
+  {
+    "notice_id": "DN-044",
+    "text": "DN-044 is a privacy notice issued by Fabrikam Transit for New York. It takes effect on 2026-08-17. No response deadline is stated. A penalty of 5,575.00 GBP may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices044@fabrikamtransit.example."
+  },
+  {
+    "notice_id": "DN-045",
+    "text": "DN-045 is a safety notice issued by Adventure Works Energy for British Columbia. It takes effect on 2026-09-18. The response deadline is 2026-09-18. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices045@adventureworksenergy.example."
+  },
+  {
+    "notice_id": "DN-046",
+    "text": "DN-046 is a compliance notice issued by Tailspin Health for Quebec. It takes effect on 2026-10-19. The response deadline is 2026-10-19. A penalty of 5,825.00 USD may apply. Required action: Submit the completed compliance report. Questions may be sent to notices046@tailspinhealth.example."
+  },
+  {
+    "notice_id": "DN-047",
+    "text": "DN-047 is a rate change notice issued by Woodgrove Data for Washington. It takes effect on 2026-11-20. The response deadline is 2026-11-20. A penalty of 5,950.00 USD may apply. Required action: Review the revised tariff and update customer billing. Questions may be sent to notices047@woodgrovedata.example."
+  },
+  {
+    "notice_id": "DN-048",
+    "text": "DN-048 is a service outage notice issued by Proseware Telecom for Illinois. It takes effect on 2026-12-21. No response deadline is stated. A penalty of 6,075.00 EUR may apply. Required action: Follow the outage advisory and report affected services. Questions may be sent to notices048@prosewaretelecom.example."
+  },
+  {
+    "notice_id": "DN-049",
+    "text": "DN-049 is a privacy notice issued by Northwind Grid for Ontario. It takes effect on 2026-01-22. The response deadline is 2026-01-22. A penalty of 6,200.00 USD may apply. Required action: Notify affected customers and update the privacy register. Questions may be sent to notices049@northwindgrid.example."
+  },
+  {
+    "notice_id": "DN-050",
+    "text": "DN-050 is a safety notice issued by Contoso Cloud for California. It takes effect on 2026-02-23. The response deadline is 2026-02-23. No monetary penalty is specified. Required action: Suspend affected operations and complete the safety inspection. Questions may be sent to notices050@contosocloud.example."
+  }
+]

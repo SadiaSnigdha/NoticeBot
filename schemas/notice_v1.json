@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.test/schemas/domain-notice-v1.json",
+  "title": "DomainNotice",
+  "description": "Structured extraction from a regulatory or administrative domain notice.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "notice_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notice_type": {
+      "type": "string",
+      "enum": ["compliance", "rate_change", "service_outage", "privacy", "safety"]
+    },
+    "organization": {
+      "type": "string",
+      "minLength": 1
+    },
+    "jurisdiction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "deadline": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "action_required": {
+      "type": "string",
+      "minLength": 1
+    },
+    "penalty_amount": {
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "currency": {
+      "type": ["string", "null"],
+      "enum": ["USD", "EUR", "GBP", "CAD", null]
+    },
+    "contact_email": {
+      "type": "string",
+      "format": "email"
+    }
+  },
+  "required": [
+    "schema_version",
+    "notice_id",
+    "notice_type",
+    "organization",
+    "jurisdiction",
+    "effective_date",
+    "deadline",
+    "action_required",
+    "penalty_amount",
+    "currency",
+    "contact_email"
+  ]
+}
