@@ -22,6 +22,24 @@ Run the Assignment 2 scripted-model tests without network access or model weight
 python -m pytest -v tests/test_assignment2.py
 ```
 
+## Assignment 1: run the three-tool agent
+
+Run the scripted loop tests without network access or model weights:
+
+```powershell
+python -m pytest -v tests/test_agent_loop.py
+```
+
+To run one question against the local Ollama model, first start Ollama and pull the
+model as described in Setup, then run:
+
+```powershell
+python -c "from pathlib import Path; from domain_notice_extractor.agent_loop import run_agent; from domain_notice_extractor.model_client import OllamaClient; print(run_agent('What is the response deadline in DN-042?', OllamaClient(), task_id='manual-dn-042', jsonl_path=Path(r'results\assignment1.jsonl'), model='qwen2.5:3b'))"
+```
+
+The attempt record is appended to `results/assignment1.jsonl`. Change the question,
+`task_id`, or model as needed; use a new `task_id` for a different task.
+
 Run the full test suite:
 
 ```powershell
