@@ -1,0 +1,97 @@
+{
+  "tasks": 20,
+  "trials": 60,
+  "metrics": {
+    "pass@3": 0.4,
+    "pass^3": 0.15,
+    "per_trial_pass_rate": 0.2833333333333333
+  },
+  "successful_trials": 17,
+  "status_counts": {
+    "completed": 34,
+    "malformed_reply": 14,
+    "step_limit": 12
+  },
+  "common_failure_reasons": [
+    {
+      "reason": "terminal_status:malformed_reply",
+      "count": 14
+    },
+    {
+      "reason": "terminal_status:step_limit",
+      "count": 12
+    },
+    {
+      "reason": "invalid_json_answer",
+      "count": 9
+    },
+    {
+      "reason": "answer_is_not_an_object",
+      "count": 4
+    },
+    {
+      "reason": "field_mismatch:notice_ids",
+      "count": 3
+    },
+    {
+      "reason": "field_mismatch:notice_type",
+      "count": 1
+    }
+  ],
+  "wall_clock_ms": {
+    "median": 57425.887,
+    "p95": 133911.952
+  },
+  "tokens": {
+    "input": 265808,
+    "output": 11560
+  },
+  "cost_usd": {
+    "total": null,
+    "available_trials": 0
+  },
+  "cost_reporting_policy": "Total cost is null unless all attempts have cost data. Per-attempt cost is null unless both configured per-million rates and both token counts are available; when priced, the Class 1 ledger formula is used.",
+  "evaluation_id": "20261202T025051Z-731f1762",
+  "model": "qwen2.5:3b",
+  "corpus_version": "Class 2 50-notice corpus",
+  "prompt_version": "notice-agent-eval-v1",
+  "temperature": 0.1,
+  "base_seed": 42,
+  "seed_policy": "base seed plus trial index minus one",
+  "max_tokens": 256,
+  "max_steps": 5,
+  "trials_per_task": 3,
+  "corpus_path": "F:\\books\\7th sem\\NoticeBot\\data\\corpus.json",
+  "corpus_sha256": "12a9b842a6405d20668b698f0c7f4c5b23bc5ccede10469598155a10462527d5",
+  "answer_key_path": "F:\\books\\7th sem\\NoticeBot\\data\\answer_key.json",
+  "answer_key_sha256": "e1216bdf77ed6476842c6275cc7ed4c2e9b3ed140e7b4ffe9211a05d88454dca",
+  "input_cost_per_million_usd": null,
+  "output_cost_per_million_usd": null,
+  "task_ids": [
+    "lookup-deadline-dn-001",
+    "lookup-organization-dn-002",
+    "lookup-type-dn-003",
+    "lookup-jurisdiction-dn-007",
+    "lookup-action-dn-010",
+    "lookup-contact-dn-014",
+    "absent-deadline-dn-004",
+    "absent-deadline-dn-008",
+    "absent-deadline-dn-012",
+    "absent-deadline-dn-016",
+    "nullable-penalty-dn-005",
+    "deadline-among-multiple-notices",
+    "lookup-multiple-fields-dn-050",
+    "find-notice-by-deadline-date",
+    "find-notice-by-effective-date",
+    "list-first-three-safety-notices",
+    "search-privacy-contoso-cloud",
+    "search-rate-change-woodgrove",
+    "count-service-outage-notices",
+    "find-notice-by-category-and-effective-date"
+  ],
+  "output_files": {
+    "run_records_jsonl": "F:\\books\\7th sem\\NoticeBot\\results\\evaluations\\20261202T025051Z-731f1762\\run_records.jsonl",
+    "summary_json": "F:\\books\\7th sem\\NoticeBot\\results\\evaluations\\20261202T025051Z-731f1762\\summary.json",
+    "summary_markdown": "F:\\books\\7th sem\\NoticeBot\\results\\evaluations\\20261202T025051Z-731f1762\\summary.md"
+  }
+}

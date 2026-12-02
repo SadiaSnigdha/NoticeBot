@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-028",
+  "issuer": "Fabrikam Transit",
+  "location": "New York",
+  "effectiveDate": "2026-04-01",
+  "responseDeadline": null,
+  "penaltyAmount": 3575.00,
+  "penaltyCurrency": "USD",
+  "requiredAction": "Follow the outage advisory and report affected services",
+  "contactEmail": "notices028@fabrikamtransit.example"
+}
+```

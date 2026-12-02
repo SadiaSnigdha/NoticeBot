@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-005",
+  "notice_type": "safety",
+  "organization": "Adventure Works Energy",
+  "jurisdiction": "British Columbia",
+  "effective_date": "2026-05-06",
+  "deadline": "2026-05-06",
+  "action_required": "Suspend affected operations and complete the safety inspection",
+  "penalty_amount": null,
+  "currency": null,
+  "contact_email": "notices005@adventureworksenergy.example"
+}

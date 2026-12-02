@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-033",
+  "notice_type": "service_outage",
+  "organization": "Northwind Grid",
+  "jurisdiction": "Ontario",
+  "effective_date": "2026-09-06",
+  "deadline": "2026-09-06",
+  "action_required": "Follow the outage advisory and report affected services",
+  "penalty_amount": 4200.00,
+  "currency": "GBP",
+  "contact_email": "notices033@northwindgrid.example"
+}

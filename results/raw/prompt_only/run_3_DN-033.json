@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-033",
+  "issuer": "Northwind Grid",
+  "region": "Ontario",
+  "effectiveDate": "2026-09-06",
+  "responseDeadline": "2026-09-06",
+  "penaltyAmount": 4200.00,
+  "penaltyCurrency": "GBP",
+  "requiredAction": "Follow the outage advisory and report affected services",
+  "contactEmail": "notices033@northwindgrid.example"
+}
+```

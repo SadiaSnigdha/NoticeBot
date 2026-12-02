@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-025",
+  "notice_type": "safety",
+  "organization": "Northwind Grid",
+  "jurisdiction": "Ontario",
+  "effective_date": "2026-01-26",
+  "deadline": "2026-01-26",
+  "action_required": "Suspend affected operations and complete the safety inspection",
+  "penalty_amount": null,
+  "currency": null,
+  "contact_email": "notices025@northwindgrid.example"
+}

@@ -1,0 +1,13 @@
+```json
+{
+    "noticeId": "DN-015",
+    "issuer": "Woodgrove Data",
+    "region": "Washington",
+    "issueDate": null,
+    "effectDate": "2026-03-16",
+    "responseDeadline": "2026-03-16",
+    "monetaryPenalty": null,
+    "requiredAction": "Suspend affected operations and complete the safety inspection",
+    "contactEmail": "notices015@woodgrovedata.example"
+}
+```

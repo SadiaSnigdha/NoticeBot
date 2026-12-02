@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-047",
+  "issuer": "Woodgrove Data",
+  "location": "Washington",
+  "effectiveDate": "2026-11-20",
+  "responseDeadline": "2026-11-20",
+  "penaltyAmount": 5950.00,
+  "penaltyCurrency": "USD",
+  "requiredAction": "Review the revised tariff and update customer billing",
+  "contactEmail": "notices047@woodgrovedata.example"
+}
+```

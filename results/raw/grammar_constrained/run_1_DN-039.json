@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-039",
+  "notice_type": "privacy",
+  "organization": "Woodgrove Data",
+  "jurisdiction": "Washington",
+  "effective_date": "2026-03-12",
+  "deadline": "2026-03-12",
+  "action_required": "Notify affected customers and update the privacy register",
+  "penalty_amount": 4950.00,
+  "currency": "CAD",
+  "contact_email": "notices039@woodgrovedata.example"
+}

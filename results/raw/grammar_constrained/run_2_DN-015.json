@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-015",
+  "notice_type": "safety",
+  "organization": "Woodgrove Data",
+  "jurisdiction": "Washington",
+  "effective_date": "2026-03-16",
+  "deadline": "2026-03-16",
+  "action_required": "Suspend affected operations and complete the safety inspection",
+  "penalty_amount": null,
+  "currency": null,
+  "contact_email": "notices015@woodgrovedata.example"
+}

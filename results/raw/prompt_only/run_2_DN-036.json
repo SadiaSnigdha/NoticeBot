@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-036",
+  "issuer": "Fabrikam Transit",
+  "location": "New York",
+  "effectiveDate": "2026-12-09",
+  "responseDeadline": null,
+  "penaltyAmount": "4,575.00 EUR",
+  "penaltyCurrency": "EUR",
+  "requiredAction": "Submit the completed compliance report",
+  "contactEmail": "notices036@fabrikamtransit.example"
+}
+```

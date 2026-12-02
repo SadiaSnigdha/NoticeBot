@@ -1,0 +1,12 @@
+```json
+{
+  "noticeId": "DN-050",
+  "issuer": "Contoso Cloud",
+  "state": "California",
+  "effectiveDate": "2026-02-23",
+  "responseDeadline": "2026-02-23",
+  "monetaryPenalty": null,
+  "requiredAction": "Suspend affected operations and complete the safety inspection",
+  "contactEmail": "notices050@contosocloud.example"
+}
+```

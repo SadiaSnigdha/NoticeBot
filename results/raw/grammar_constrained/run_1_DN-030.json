@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-030",
+  "notice_type": "safety",
+  "organization": "Tailspin Health",
+  "jurisdiction": "Quebec",
+  "effective_date": "2026-06-03",
+  "deadline": "2026-06-03",
+  "action_required": "Suspend affected operations and complete the safety inspection",
+  "penalty_amount": null,
+  "currency": null,
+  "contact_email": "notices030@tailspinhealth.example"
+}

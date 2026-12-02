@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-031",
+  "notice_type": "compliance",
+  "organization": "Woodgrove Data",
+  "jurisdiction": "Washington",
+  "effective_date": "2026-07-04",
+  "deadline": "2026-07-04",
+  "action_required": "Submit the completed compliance report",
+  "penalty_amount": 3950.00,
+  "currency": "USD",
+  "contact_email": "notices031@woodgrovedata.example"
+}

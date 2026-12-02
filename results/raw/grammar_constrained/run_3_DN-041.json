@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-041",
+  "notice_type": "compliance",
+  "organization": "Northwind Grid",
+  "jurisdiction": "Ontario",
+  "effective_date": "2026-05-14",
+  "deadline": "2026-05-14",
+  "action_required": "Submit the completed compliance report",
+  "penalty_amount": 5200.00,
+  "currency": "USD",
+  "contact_email": "notices041@northwindgrid.example"
+}

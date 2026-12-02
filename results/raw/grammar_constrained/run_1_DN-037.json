@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-037",
+  "notice_type": "rate_change",
+  "organization": "Adventure Works Energy",
+  "jurisdiction": "British Columbia",
+  "effective_date": "2026-01-10",
+  "deadline": "2026-01-10",
+  "action_required": "Review the revised tariff and update customer billing",
+  "penalty_amount": 4700.00,
+  "currency": "USD",
+  "contact_email": "notices037@adventureworksenergy.example"
+}

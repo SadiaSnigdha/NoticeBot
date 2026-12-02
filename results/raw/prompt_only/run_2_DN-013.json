@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-013",
+  "issuer": "Adventure Works Energy",
+  "affectedArea": "British Columbia",
+  "effectiveDate": "2026-01-14",
+  "responseDeadline": "2026-01-14",
+  "penaltyAmount": 1700.00,
+  "penaltyCurrency": "CAD",
+  "requiredAction": "Follow the outage advisory and report affected services",
+  "contactEmail": "notices013@adventureworksenergy.example"
+}
+```

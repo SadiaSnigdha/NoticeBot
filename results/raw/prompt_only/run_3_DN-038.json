@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-038",
+  "issuer": "Tailspin Health",
+  "affectedArea": "Quebec",
+  "effectiveDate": "2026-02-11",
+  "responseDeadline": "2026-02-11",
+  "penaltyAmount": 4825.00,
+  "penaltyCurrency": "USD",
+  "requiredAction": "Follow the outage advisory and report affected services",
+  "contactEmail": "notices038@tailspinhealth.example"
+}
+```

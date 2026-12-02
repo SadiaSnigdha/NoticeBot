@@ -1,0 +1,65 @@
+{
+  "configuration": {
+    "model": "qwen2.5:7b",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 512,
+    "runs": 3
+  },
+  "methods": {
+    "prompt_only": {
+      "runs": [
+        {
+          "invalid_rate": 1.0,
+          "field_accuracy": 0.0
+        },
+        {
+          "invalid_rate": 1.0,
+          "field_accuracy": 0.0
+        },
+        {
+          "invalid_rate": 1.0,
+          "field_accuracy": 0.0
+        }
+      ],
+      "spread": {
+        "invalid_rate": 0.0,
+        "field_accuracy": 0.0
+      }
+    },
+    "grammar_constrained": {
+      "runs": [
+        {
+          "invalid_rate": 0.0,
+          "field_accuracy": 0.9963636363636365
+        },
+        {
+          "invalid_rate": 0.0,
+          "field_accuracy": 0.9963636363636365
+        },
+        {
+          "invalid_rate": 0.0,
+          "field_accuracy": 0.9963636363636365
+        }
+      ],
+      "spread": {
+        "invalid_rate": 0.0,
+        "field_accuracy": 0.0
+      }
+    }
+  },
+  "ledger_totals": {
+    "grammar_constrained": {
+      "calls": 150,
+      "prompt_tokens": 22791,
+      "completion_tokens": 20361,
+      "notional_cost_usd": 0.0
+    },
+    "prompt_only": {
+      "calls": 150,
+      "prompt_tokens": 22791,
+      "completion_tokens": 18234,
+      "notional_cost_usd": 0.0
+    }
+  }
+}

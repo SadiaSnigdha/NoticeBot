@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-031",
+  "issuer": "Woodgrove Data",
+  "state": "Washington",
+  "effectiveDate": "2026-07-04",
+  "responseDeadline": "2026-07-04",
+  "penaltyAmount": 3950.00,
+  "penaltyCurrency": "USD",
+  "requiredAction": "Submit the completed compliance report",
+  "contactEmail": "notices031@woodgrovedata.example"
+}
+```

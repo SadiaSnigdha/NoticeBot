@@ -1,0 +1,12 @@
+```json
+{
+  "noticeId": "DN-035",
+  "issuingInstitution": "Blue Harbor Bank",
+  "state": "Texas",
+  "effectiveDate": "2026-11-08",
+  "responseDeadline": "2026-11-08",
+  "monetaryPenalty": null,
+  "requiredAction": "Suspend affected operations and complete the safety inspection",
+  "contactEmail": "notices035@blueharborbank.example"
+}
+```

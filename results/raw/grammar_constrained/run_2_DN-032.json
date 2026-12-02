@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-032",
+  "notice_type": "rate_change",
+  "organization": "Proseware Telecom",
+  "jurisdiction": "Illinois",
+  "effective_date": "2026-08-05",
+  "deadline": null,
+  "action_required": "Review the revised tariff and update customer billing",
+  "penalty_amount": 4075.00,
+  "currency": "USD",
+  "contact_email": "notices032@prosewaretelecom.example"
+}

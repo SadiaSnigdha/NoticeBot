@@ -1,0 +1,13 @@
+```json
+{
+    "noticeId": "DN-002",
+    "issuer": "Contoso Cloud",
+    "region": "California",
+    "effectiveDate": "2026-02-03",
+    "responseDeadline": "2026-02-03",
+    "penaltyAmount": 325.00,
+    "penaltyCurrency": "USD",
+    "requiredAction": "Review the revised tariff and update customer billing",
+    "contactEmail": "notices002@contosocloud.example"
+}
+```

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-012",
+  "notice_type": "rate_change",
+  "organization": "Fabrikam Transit",
+  "jurisdiction": "New York",
+  "effective_date": "2026-12-13",
+  "deadline": null,
+  "action_required": "Review the revised tariff and update customer billing",
+  "penalty_amount": 1575.00,
+  "currency": "EUR",
+  "contact_email": "notices012@fabrikamtransit.example"
+}

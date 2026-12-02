@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-042",
+  "notice_type": "rate_change",
+  "organization": "Contoso Cloud",
+  "jurisdiction": "California",
+  "effective_date": "2026-06-15",
+  "deadline": "2026-06-15",
+  "action_required": "Review the revised tariff and update customer billing",
+  "penalty_amount": 5325.00,
+  "currency": "EUR",
+  "contact_email": "notices042@contosocloud.example"
+}

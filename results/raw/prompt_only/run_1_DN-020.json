@@ -1,0 +1,12 @@
+```json
+{
+  "noticeId": "DN-020",
+  "issuer": "Fabrikam Transit",
+  "location": "New York",
+  "effectiveDate": "2026-08-21",
+  "responseDeadline": null,
+  "monetaryPenalty": null,
+  "requiredAction": "Suspend affected operations and complete the safety inspection",
+  "contactEmail": "notices020@fabrikamtransit.example"
+}
+```

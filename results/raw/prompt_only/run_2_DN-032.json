@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-032",
+  "issuer": "Proseware Telecom",
+  "state": "Illinois",
+  "effectiveDate": "2026-08-05",
+  "responseDeadline": null,
+  "penaltyAmount": 4075.00,
+  "penaltyCurrency": "USD",
+  "requiredAction": "Review the revised tariff and update customer billing",
+  "contactEmail": "notices032@prosewaretelecom.example"
+}
+```

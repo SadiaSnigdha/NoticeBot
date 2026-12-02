@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-047",
+  "notice_type": "rate_change",
+  "organization": "Woodgrove Data",
+  "jurisdiction": "Washington",
+  "effective_date": "2026-11-20",
+  "deadline": "2026-11-20",
+  "action_required": "Review the revised tariff and update customer billing",
+  "penalty_amount": 5950.00,
+  "currency": "USD",
+  "contact_email": "notices047@woodgrovedata.example"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-011",
+  "notice_type": "compliance",
+  "organization": "Blue Harbor Bank for Texas",
+  "jurisdiction": "Texas",
+  "effective_date": "2026-11-12",
+  "deadline": "2026-11-12",
+  "action_required": "Submit the completed compliance report",
+  "penalty_amount": 1450.00,
+  "currency": "GBP",
+  "contact_email": "notices011@blueharborbank.example"
+}

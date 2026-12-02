@@ -1,0 +1,13 @@
+```json
+{
+    "noticeId": "DN-005",
+    "issuer": "Adventure Works Energy",
+    "region": "British Columbia",
+    "issueDate": null,
+    "effectDate": "2026-05-06",
+    "responseDeadline": "2026-05-06",
+    "monetaryPenalty": null,
+    "requiredAction": "Suspend affected operations and complete the safety inspection",
+    "contactEmail": "notices005@adventureworksenergy.example"
+}
+```

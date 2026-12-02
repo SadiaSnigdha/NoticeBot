@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-003",
+  "issuer": "Blue Harbor Bank",
+  "state": "Texas",
+  "effectiveDate": "2026-03-04",
+  "responseDeadline": "2026-03-04",
+  "penaltyAmount": 450.00,
+  "penaltyCurrency": "EUR",
+  "requiredAction": "Follow the outage advisory and report affected services",
+  "contactEmail": "notices003@blueharborbank.example"
+}
+```

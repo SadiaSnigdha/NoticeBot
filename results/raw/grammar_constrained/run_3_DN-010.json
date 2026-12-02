@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-010",
+  "notice_type": "safety",
+  "organization": "Contoso Cloud",
+  "jurisdiction": "California",
+  "effective_date": "2026-10-11",
+  "deadline": "2026-10-11",
+  "action_required": "Suspend affected operations and complete the safety inspection",
+  "penalty_amount": null,
+  "currency": null,
+  "contact_email": "notices010@contosocloud.example"
+}

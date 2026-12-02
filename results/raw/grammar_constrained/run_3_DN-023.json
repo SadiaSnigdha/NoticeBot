@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-023",
+  "notice_type": "service_outage",
+  "organization": "Woodgrove Data",
+  "jurisdiction": "Washington",
+  "effective_date": "2026-11-24",
+  "deadline": "2026-11-24",
+  "action_required": "Follow the outage advisory and report affected services",
+  "penalty_amount": 2950.00,
+  "currency": "USD",
+  "contact_email": "notices023@woodgrovedata.example"
+}

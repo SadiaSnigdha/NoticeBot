@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-038",
+  "notice_type": "service_outage",
+  "organization": "Tailspin Health",
+  "jurisdiction": "Quebec",
+  "effective_date": "2026-02-11",
+  "deadline": "2026-02-11",
+  "action_required": "Follow the outage advisory and report affected services",
+  "penalty_amount": 4825.00,
+  "currency": "USD",
+  "contact_email": "notices038@tailspinhealth.example"
+}

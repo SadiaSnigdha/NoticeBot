@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-004",
+  "notice_type": "privacy",
+  "organization": "Fabrikam Transit",
+  "jurisdiction": "New York",
+  "effective_date": "2026-04-05",
+  "deadline": null,
+  "action_required": "Notify affected customers and update the privacy register",
+  "penalty_amount": 575.00,
+  "currency": "USD",
+  "contact_email": "notices004@fabrikamtransit.example"
+}

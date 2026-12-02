@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-022",
+  "notice_type": "rate_change",
+  "organization": "Tailspin Health",
+  "jurisdiction": "Quebec",
+  "effective_date": "2026-10-23",
+  "deadline": "2026-10-23",
+  "action_required": "Review the revised tariff and update customer billing",
+  "penalty_amount": 2825.00,
+  "currency": "GBP",
+  "contact_email": "notices022@tailspinhealth.example"
+}

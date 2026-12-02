@@ -1,0 +1,13 @@
+```json
+{
+  "noticeId": "DN-004",
+  "issuer": "Fabrikam Transit",
+  "location": "New York",
+  "effectiveDate": "2026-04-05",
+  "responseDeadline": null,
+  "penaltyAmount": 575.00,
+  "penaltyCurrency": "USD",
+  "requiredAction": "Notify affected customers and update the privacy register",
+  "contactEmail": "notices004@fabrikamtransit.example"
+}
+```

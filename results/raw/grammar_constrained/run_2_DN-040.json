@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "notice_id": "DN-040",
+  "notice_type": "safety",
+  "organization": "Proseware Telecom",
+  "jurisdiction": "Illinois",
+  "effective_date": "2026-04-13",
+  "deadline": null,
+  "action_required": "Suspend affected operations and complete the safety inspection",
+  "penalty_amount": null,
+  "currency": null,
+  "contact_email": "notices040@prosewaretelecom.example"
+}
